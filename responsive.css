@@ -1,0 +1,1049 @@
+@media (max-width: 1399px) {
+
+    .wrapper {
+        padding: 30px 35px;
+    }
+
+    .opening-title,
+    .role-title,
+    .portfolio-title {
+        font-size: 110px;
+        letter-spacing: 14px;
+    }
+
+    .role-title {
+        font-size: 75px;
+        line-height: 95px;
+    }
+
+    .hero-title2 {
+        font-size: 80px !important;
+    }
+
+    .hero-subtitle {
+        font-size: 23px;
+    }
+
+    .nav li a {
+        font-size: 17px;
+    }
+
+    .btn {
+        font-size: 18px;
+    }
+
+    .about-side p,
+    .service-side p,
+    .project-side p {
+        font-size: 26px;
+    }
+
+    .about-side h2,
+    .service-side h2,
+    .project-side h2 {
+        font-size: 70px;
+        line-height: 90px;
+    }
+
+    .service-side h2 {
+        font-size: 85px !important;
+    }
+
+    .about-lit {
+        font-size: 25px;
+        line-height: 48px;
+    }
+
+    .skill-card {
+        height: 470px;
+        padding: 30px;
+    }
+
+    .skill-card h3 {
+        font-size: 32px;
+    }
+
+    .skill-card p,
+    .skill-card ul li {
+        font-size: 17px;
+    }
+
+    .about-stats h2 {
+        font-size: 55px;
+    }
+
+    .about-stats p {
+        font-size: 18px;
+    }
+
+    .service2,
+    .project2 {
+        font-size: 20px !important;
+        line-height: 34px !important;
+    }
+
+    .srv-row h3 {
+        font-size: 42px;
+    }
+
+    .srv-text {
+        font-size: 18px;
+        line-height: 31px;
+    }
+
+    .marquee-item {
+        font-size: 25px;
+        margin-right: 70px;
+    }
+
+    .pro-card h3 {
+        font-size: 35px;
+        line-height: 48px;
+    }
+
+    .pro-num {
+        font-size: 75px;
+    }
+
+    .pro-text {
+        font-size: 17px;
+        line-height: 28px;
+    }
+
+    .pro-link {
+        font-size: 17px;
+    }
+
+    .contact-tag {
+        font-size: 24px;
+    }
+
+    .contact h2 {
+        font-size: 75px;
+    }
+}
+
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .wrapper {
+        padding: 28px 30px;
+    }
+
+    .new {
+        height: 500px;
+    }
+
+    .nav li a {
+        font-size: 16px;
+    }
+
+    .nav li {
+        margin-right: 25px !important;
+    }
+
+    .btn {
+        font-size: 16px;
+        padding: 9px 18px !important;
+    }
+
+    .opening-title,
+    .portfolio-title {
+        font-size: 85px;
+        letter-spacing: 10px;
+    }
+
+    .role-title {
+        font-size: 55px;
+        line-height: 70px;
+        letter-spacing: 4px;
+    }
+
+    .hero-title2 {
+        font-size: 65px !important;
+        letter-spacing: 8px;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+        letter-spacing: 3px;
+    }
+
+
+    /* ABOUT */
+
+    .about {
+        margin-top: 70px;
+    }
+
+    .about-side p,
+    .service-side p,
+    .project-side p {
+        font-size: 20px;
+        letter-spacing: 3px;
+    }
+
+    .about-side p span,
+    .service-side p span,
+    .project-side p span {
+        width: 10px;
+        height: 10px;
+        box-shadow: 0 0 12px 3px rgba(108, 99, 255, .7);
+    }
+
+    .about-side h2,
+    .service-side h2,
+    .project-side h2 {
+        font-size: 55px;
+        line-height: 68px;
+        letter-spacing: 3px;
+        margin-bottom: 28px;
+    }
+
+    .service-side h2 {
+        font-size: 65px !important;
+    }
+
+    .about-lit {
+        font-size: 19px;
+        line-height: 34px;
+    }
+
+    .about-photo img {
+        border-radius: 14px !important;
+    }
+
+
+    /* SKILLS */
+
+    .skill-card {
+        height: 390px;
+        padding: 25px;
+    }
+
+    .skill-card h3 {
+        font-size: 28px;
+    }
+
+    .skill-card p {
+        font-size: 16px;
+        line-height: 26px;
+    }
+
+    .skill-card ul {
+        padding-left: 20px !important;
+    }
+
+    .skill-card ul li {
+        font-size: 15px;
+        margin-bottom: 8px !important;
+    }
+
+    .about-stats {
+        padding-top: 25px;
+    }
+
+    .about-stats h2 {
+        font-size: 45px;
+    }
+
+    .about-stats p {
+        font-size: 15px;
+    }
+
+
+    /* SERVICES */
+
+    .service2,
+    .project2 {
+        font-size: 17px !important;
+        line-height: 29px !important;
+    }
+
+    .srv-row h3 {
+        font-size: 34px;
+    }
+
+    .srv-num {
+        font-size: 17px !important;
+    }
+
+    .srv-arrow {
+        width: 50px;
+        height: 50px;
+        flex-shrink: 0;
+    }
+
+    .srv-text {
+        max-width: 600px;
+        font-size: 16px;
+        line-height: 27px;
+    }
+
+    .srv-body .badge {
+        font-size: 13px !important;
+        padding: 7px 14px !important;
+        margin-right: 5px !important;
+        margin-bottom: 6px !important;
+    }
+
+    .marquee {
+        margin-top: 70px;
+    }
+
+    .marquee-item {
+        font-size: 21px;
+        margin-right: 60px;
+    }
+
+    .marquee-item i {
+        font-size: 22px;
+    }
+
+
+    /* PROJECTS */
+
+    .project-side h2 {
+        height: auto !important;
+    }
+
+    .project2 {
+        max-width: 600px;
+    }
+
+    .pro-card {
+        position: sticky;
+        top: 20px;
+        padding: 30px !important;
+    }
+
+    .pro-num {
+        font-size: 65px;
+    }
+
+    .pro-card h3 {
+        font-size: 30px;
+        line-height: 40px;
+    }
+
+    .pro-text {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .pro-card .badge {
+        font-size: 12px !important;
+        padding: 7px 13px !important;
+        margin-right: 5px !important;
+        margin-bottom: 6px !important;
+    }
+
+    .pro-link {
+        font-size: 15px;
+    }
+
+    .pro-bar {
+        padding: 11px;
+        gap: 8px;
+    }
+
+    .pro-bar span {
+        width: 10px;
+        height: 10px;
+    }
+
+    .pro-screen img {
+        height: 270px;
+        object-fit: cover;
+    }
+
+
+    /* CONTACT */
+
+    .contact {
+        margin-top: 40px;
+    }
+
+    .contact-tag {
+        font-size: 20px;
+    }
+
+    .contact-tag span {
+        width: 10px;
+        height: 10px;
+        box-shadow: 0 0 12px 3px rgba(108, 99, 255, .7);
+    }
+
+    .contact h2 {
+        font-size: 65px;
+        line-height: 78px;
+    }
+
+    .contact h4 {
+        font-size: 18px;
+    }
+
+    .contact li p {
+        font-size: 16px;
+    }
+
+    .contact i {
+        font-size: 20px;
+        padding: 11px !important;
+    }
+
+    .contact-find {
+        font-size: 22px;
+    }
+}
+
+
+@media (max-width: 991px) {
+
+    .wrapper {
+        padding: 25px 30px;
+    }
+
+    .new {
+        height: auto;
+        min-height: 500px;
+    }
+
+    .nav-bar {
+        position: relative;
+    }
+
+    .navbar-toggler {
+        padding: 8px 10px;
+        border: 1px solid #393B6E !important;
+    }
+
+    .navbar-toggler:focus {
+        box-shadow: none;
+    }
+
+    .navbar-collapse {
+        margin-top: 20px;
+        padding: 20px;
+        border: 1px solid var(--border);
+        background: #05050a;
+    }
+
+    .nav {
+        gap: 5px;
+    }
+
+    .nav li a {
+        display: block;
+        padding: 10px 0;
+        font-size: 17px;
+    }
+
+    .nav li a:hover {
+        padding-bottom: 10px;
+    }
+
+    .nav-btn {
+        width: 100%;
+        margin-top: 15px !important;
+    }
+
+    .opening-title,
+    .role-title,
+    .portfolio-title {
+        font-size: 75px;
+        letter-spacing: 9px;
+    }
+
+    .role-title {
+        font-size: 55px;
+        line-height: 70px;
+    }
+
+    .hero-title2 {
+        font-size: 65px !important;
+    }
+
+    .hero-subtitle {
+        font-size: 19px;
+        letter-spacing: 3px;
+    }
+
+    .about {
+        margin-top: 60px;
+    }
+
+    .about-side h2,
+    .service-side h2,
+    .project-side h2 {
+        font-size: 65px;
+        line-height: 75px;
+    }
+
+    .service-side h2 {
+        font-size: 70px !important;
+    }
+
+    .about-lit {
+        margin-top: 10px;
+        font-size: 21px;
+        line-height: 38px;
+        text-align: left;
+    }
+
+    .skill-card {
+        height: auto;
+        min-height: 400px;
+        padding: 28px;
+    }
+
+    .skill-card h3 {
+        font-size: 30px;
+    }
+
+    .skill-card p {
+        line-height: 28px;
+    }
+
+    .about-stats {
+        padding-top: 30px;
+    }
+
+    .about-stats h2 {
+        font-size: 48px;
+    }
+
+    .about-stats p {
+        font-size: 16px;
+    }
+
+    .service2 {
+        margin-top: -10px;
+    }
+
+    .srv-row h3 {
+        font-size: 35px;
+    }
+
+    .srv-arrow {
+        width: 52px;
+        height: 52px;
+        flex-shrink: 0;
+    }
+
+    .srv-text {
+        max-width: 600px;
+        font-size: 17px;
+        line-height: 29px;
+    }
+
+    .srv-body .badge {
+        font-size: 14px !important;
+    }
+
+    .badge {
+        padding: 8px 16px !important;
+    }
+
+    .marquee {
+        margin-top: 70px;
+    }
+
+    .marquee-item {
+        font-size: 22px;
+        margin-right: 60px;
+    }
+
+    .marquee-item i {
+        font-size: 23px;
+    }
+
+    .project-side h2 {
+        height: auto !important;
+    }
+
+    .project2 {
+        max-width: 650px;
+    }
+
+    .pro-card {
+        position: relative;
+        top: auto;
+    }
+
+    .pro-card h3 {
+        font-size: 32px;
+        line-height: 43px;
+    }
+
+    .pro-num {
+        font-size: 65px;
+    }
+
+    .pro-screen img {
+        height: 320px;
+    }
+
+    .contact {
+        margin-top: 40px;
+    }
+
+    .contact h2 {
+        font-size: 65px;
+    }
+
+    .contact-tag {
+        font-size: 22px;
+    }
+}
+
+
+@media (max-width: 767px) {
+
+    .wrapper {
+        padding: 22px 20px;
+    }
+
+    #hero {
+        min-height: 100vh;
+    }
+
+    .new {
+        min-height: 100vh;
+        height: auto;
+    }
+
+    .nav-bar {
+        margin-bottom: 0 !important;
+    }
+
+    .opening-title,
+    .role-title,
+    .portfolio-title {
+        font-size: 48px;
+        letter-spacing: 6px;
+    }
+
+    .role-title {
+        font-size: 35px;
+        line-height: 48px;
+        letter-spacing: 3px;
+        padding: 0 20px;
+    }
+
+    .hero-content {
+        min-height: 100vh;
+    }
+
+    .new2 {
+        min-height: calc(100vh - 110px);
+        padding-bottom: 35px;
+        align-items: flex-end !important;
+    }
+
+    .hero-title2 {
+        font-size: 45px !important;
+        letter-spacing: 6px;
+        margin-bottom: 15px !important;
+    }
+
+    .hero-subtitle {
+        font-size: 13px;
+        letter-spacing: 2px;
+        line-height: 22px;
+    }
+
+    .about {
+        margin-top: 45px;
+    }
+
+    .about-side p,
+    .service-side p,
+    .project-side p {
+        font-size: 17px;
+        letter-spacing: 2px;
+        gap: 10px !important;
+    }
+
+    .about-side p span,
+    .service-side p span,
+    .project-side p span {
+        width: 8px;
+        height: 8px;
+        box-shadow: 0 0 10px 2px rgba(108, 99, 255, .7);
+    }
+
+    .about-side h2,
+    .service-side h2,
+    .project-side h2 {
+        font-size: 42px;
+        line-height: 52px;
+        letter-spacing: 2px;
+        margin-bottom: 25px;
+    }
+
+    .service-side h2 {
+        font-size: 45px !important;
+    }
+
+    .about-photo img {
+        border-radius: 14px !important;
+    }
+
+    .about-lit {
+        font-size: 16px;
+        line-height: 29px;
+        margin-top: 5px;
+    }
+
+    .skill-card {
+        min-height: 0;
+        height: auto;
+        padding: 22px;
+    }
+
+    .skill-card h3 {
+        font-size: 25px;
+        margin-bottom: 15px !important;
+    }
+
+    .skill-card p {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    .skill-card ul {
+        margin-top: 20px !important;
+        padding-left: 20px !important;
+    }
+
+    .skill-card ul li {
+        font-size: 15px;
+        margin-bottom: 9px !important;
+    }
+
+    .about-stats {
+        padding-top: 25px;
+        margin-top: 25px !important;
+    }
+
+    .about-stats h2 {
+        font-size: 32px;
+        margin-bottom: 5px;
+    }
+
+    .about-stats p {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .service2,
+    .project2 {
+        font-size: 15px !important;
+        line-height: 26px !important;
+    }
+
+    .service2 {
+        margin-top: 0;
+    }
+
+    .srv-row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .srv-row>div:first-child {
+        padding: 18px 5px !important;
+    }
+
+    .srv-num {
+        font-size: 14px !important;
+        flex-shrink: 0;
+    }
+
+    .srv-row h3 {
+        font-size: 19px;
+        line-height: 27px;
+    }
+
+    .srv-row:hover h3,
+    .srv-row.open h3 {
+        padding-left: 5px;
+    }
+
+    .srv-arrow {
+        width: 42px;
+        height: 42px;
+        font-size: 16px !important;
+    }
+
+    .srv-text {
+        margin-left: 10px !important;
+        padding-left: 25px !important;
+        padding-right: 10px;
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    .srv-row.open .srv-body {
+        max-height: 260px;
+    }
+
+    .srv-body>div {
+        margin-left: 10px !important;
+        padding-left: 25px !important;
+        padding-bottom: 22px !important;
+        margin-top: 15px !important;
+    }
+
+    .srv-body .badge {
+        font-size: 11px !important;
+        padding: 6px 11px !important;
+        margin-right: 5px !important;
+        margin-bottom: 7px !important;
+    }
+
+    .marquee {
+        margin-top: 55px;
+    }
+
+    .marquee-item {
+        font-size: 17px;
+        margin-right: 45px;
+        gap: 10px;
+    }
+
+    .marquee-item i {
+        font-size: 18px;
+    }
+
+    .project-side {
+        padding-top: 10px;
+    }
+
+    .project2 {
+        max-width: 330px;
+        margin-top: 10px !important;
+    }
+
+    .pro-wrap {
+        margin-top: 25px !important;
+    }
+
+    .pro-card {
+        padding: 20px !important;
+        margin-bottom: 18px !important;
+        border-radius: 16px !important;
+    }
+
+    .pro-card .row {
+        gap: 25px !important;
+    }
+
+    .pro-num {
+        font-size: 48px;
+        line-height: 1;
+        margin-bottom: 0;
+    }
+
+    .pro-card h3 {
+        font-size: 23px;
+        line-height: 32px;
+        margin-top: 12px !important;
+    }
+
+    .pro-text {
+        font-size: 14px;
+        line-height: 23px;
+        margin: 12px 0 18px !important;
+    }
+
+    .pro-card .badge {
+        font-size: 11px !important;
+        padding: 6px 11px !important;
+        margin-right: 4px !important;
+        margin-bottom: 6px !important;
+    }
+
+    .pro-link {
+        font-size: 14px;
+    }
+
+    .pro-screen {
+        border-radius: 9px !important;
+    }
+
+    .pro-bar {
+        padding: 9px 11px;
+        gap: 6px;
+    }
+
+    .pro-bar span {
+        width: 8px;
+        height: 8px;
+    }
+
+    .pro-screen img {
+        height: auto;
+        min-height: 180px;
+        max-height: 250px;
+        object-fit: cover;
+    }
+
+    .contact {
+        margin-top: 25px;
+    }
+
+    .contact-tag {
+        font-size: 16px;
+    }
+
+    .contact-tag span {
+        width: 8px;
+        height: 8px;
+        box-shadow: 0 0 10px 2px rgba(108, 99, 255, .7);
+    }
+
+    .contact h2 {
+        font-size: 40px;
+        line-height: 50px;
+        letter-spacing: 1px;
+    }
+
+    .contact li {
+        gap: 12px !important;
+        padding: 15px 0 !important;
+    }
+
+    .contact i {
+        font-size: 16px;
+        padding: 10px !important;
+        flex-shrink: 0;
+    }
+
+    .contact h4 {
+        font-size: 15px;
+        margin-bottom: 4px;
+    }
+
+    .contact li p {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .contact-find {
+        font-size: 17px;
+        margin-top: 10px;
+    }
+
+    .contact .d-flex.gap-3 {
+        gap: 10px !important;
+    }
+
+    .contact .d-flex.gap-3 a {
+        margin: 0 !important;
+    }
+
+    .contact .d-flex.gap-3 a i {
+        width: 42px;
+        height: 42px;
+        padding: 10px !important;
+        font-size: 17px;
+    }
+
+    .contact-end {
+        font-size: 12px;
+        padding-top: 18px !important;
+        margin-top: 20px !important;
+    }
+}
+
+
+@media (max-width: 400px) {
+
+    .wrapper {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .opening-title,
+    .portfolio-title {
+        font-size: 39px;
+        letter-spacing: 4px;
+    }
+
+    .role-title {
+        font-size: 29px;
+        line-height: 40px;
+        letter-spacing: 2px;
+    }
+
+    .hero-title2 {
+        font-size: 37px !important;
+        letter-spacing: 4px;
+    }
+
+    .hero-subtitle {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+    }
+
+    .about-side h2,
+    .service-side h2,
+    .project-side h2 {
+        font-size: 36px;
+        line-height: 45px;
+    }
+
+    .service-side h2 {
+        font-size: 39px !important;
+    }
+
+    .about-lit {
+        font-size: 15px;
+        line-height: 27px;
+    }
+
+    .skill-card {
+        padding: 19px;
+    }
+
+    .about-stats h2 {
+        font-size: 28px;
+    }
+
+    .about-stats p {
+        font-size: 10px;
+    }
+
+    .srv-row h3 {
+        font-size: 17px;
+    }
+
+    .srv-num {
+        font-size: 12px !important;
+    }
+
+    .srv-arrow {
+        width: 38px;
+        height: 38px;
+    }
+
+    .pro-card {
+        padding: 17px !important;
+    }
+
+    .pro-num {
+        font-size: 42px;
+    }
+
+    .pro-card h3 {
+        font-size: 21px;
+        line-height: 29px;
+    }
+
+    .contact h2 {
+        font-size: 35px;
+        line-height: 43px;
+    }
+}
